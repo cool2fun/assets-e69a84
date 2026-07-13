@@ -1,0 +1,107 @@
+{
+  "version": 2,
+  "game": "nextgen-tennis",
+  "generatedAt": "2026-07-13T06:34:40.883Z",
+  "chunkSize": 19922944,
+  "assets": {
+    "Build/nextgen_tennis_v4.data.unityweb": {
+      "kind": "data",
+      "mime": "application/octet-stream",
+      "size": 47136803,
+      "sha256": "e69f6e46a1759645bed835e6ec62998f12e2697527025f6c1afd3f7aa3f49558",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/data-e69f6e46a1759645/part-000.bin",
+          "size": 19922944,
+          "sha256": "36020803088c1f4599d9b94d34777fdd3e27d80426968110b1e4ace4f196b0fe"
+        },
+        {
+          "path": "_unity_chunks/data-e69f6e46a1759645/part-001.bin",
+          "size": 19922944,
+          "sha256": "467a046ca0b7bd3c39b5fc4cad8d55806da55a9ce01baa4fe733d8523d811784"
+        },
+        {
+          "path": "_unity_chunks/data-e69f6e46a1759645/part-002.bin",
+          "size": 7290915,
+          "sha256": "0bb9bd75b2b4e6652b90950a87dd3ec8b5f870eae033316bb76c2bfe6836bd4e"
+        }
+      ]
+    },
+    "Build/nextgen_tennis_v4.wasm.code.unityweb": {
+      "kind": "wasm",
+      "mime": "application/wasm",
+      "size": 16184690,
+      "sha256": "c796c9fc0a94aa7a241387a60a63a0fed275b6e5a1cc68bd10fa6f35f3c150cd",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/wasm-c796c9fc0a94aa7a/part-000.bin",
+          "size": 16184690,
+          "sha256": "c796c9fc0a94aa7a241387a60a63a0fed275b6e5a1cc68bd10fa6f35f3c150cd"
+        }
+      ]
+    },
+    "Build/nextgen_tennis_v4.wasm.framework.unityweb": {
+      "kind": "framework",
+      "mime": "application/javascript; charset=utf-8",
+      "size": 716949,
+      "sha256": "ef0de48053eed673a5aa9735ad4605cdaee54af421067bdb2d091004a0c948d8",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/framework-ef0de48053eed673/part-000.bin",
+          "size": 716949,
+          "sha256": "ef0de48053eed673a5aa9735ad4605cdaee54af421067bdb2d091004a0c948d8"
+        }
+      ]
+    },
+    "Build/nextgen_tennis_v4.asm.code.unityweb": {
+      "kind": "framework",
+      "mime": "application/javascript; charset=utf-8",
+      "size": 28185919,
+      "sha256": "e1659e372c038cee7d1b6fdf68a347453d81d3baff38ab8131ad3afe44221c98",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/framework-e1659e372c038cee/part-000.bin",
+          "size": 19922944,
+          "sha256": "1ca304d366d4508c974aafe66c088df22780299cb1a505b4bc47e8d8c196c854"
+        },
+        {
+          "path": "_unity_chunks/framework-e1659e372c038cee/part-001.bin",
+          "size": 8262975,
+          "sha256": "82956016578a2c39470250e82468ec546557f9749cbffe16a1ef22267fa5883f"
+        }
+      ]
+    },
+    "Build/nextgen_tennis_v4.asm.framework.unityweb": {
+      "kind": "framework",
+      "mime": "application/javascript; charset=utf-8",
+      "size": 430216,
+      "sha256": "204218bc7fc4237cb6d16ac2d3df00941ea8b2add8e56a267ca0f622ba84c2b3",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/framework-204218bc7fc4237c/part-000.bin",
+          "size": 430216,
+          "sha256": "204218bc7fc4237cb6d16ac2d3df00941ea8b2add8e56a267ca0f622ba84c2b3"
+        }
+      ]
+    },
+    "Build/nextgen_tennis_v4.asm.memory.unityweb": {
+      "kind": "memory",
+      "mime": "application/octet-stream",
+      "size": 1661034,
+      "sha256": "42763790fa5c44f8a2e6aacd6ddef195ec606d5c4366195a9cc2a6de061dd97d",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/memory-42763790fa5c44f8/part-000.bin",
+          "size": 1661034,
+          "sha256": "42763790fa5c44f8a2e6aacd6ddef195ec606d5c4366195a9cc2a6de061dd97d"
+        }
+      ]
+    }
+  }
+}
